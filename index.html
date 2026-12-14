@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="เว็บแฟนเมดธีมเกมมิง สร้างเพื่อการศึกษา">
+  <title>NEON CORE — Gaming Gear</title>
+
+  <!-- โหลดฟอนต์ที่รองรับภาษาไทย และมีฟอนต์สำรองใน CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="เมนูหลัก">
+      <a class="brand" href="#home" aria-label="NEON CORE หน้าแรก">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>NEON<span class="brand-accent">CORE</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">เปิดหรือปิดเมนู</span>
+        <span class="menu-lines" aria-hidden="true"></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#home">หน้าแรก</a>
+        <a href="#products">สินค้า</a>
+        <a href="#about">เกี่ยวกับ</a>
+        <button class="rgb-toggle" type="button" aria-pressed="false">
+          <span class="rgb-dot" aria-hidden="true"></span>
+          <span class="rgb-label">เปิดไฟ RGB</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> อุปกรณ์เกมมิงสำหรับผู้กล้า</p>
+        <h1>ปลดล็อก<br><span class="text-accent">พลังการเล่น</span></h1>
+        <p class="hero-description">
+          พร้อมพุ่งทะยานไปอีกระดับหรือยัง? เลือกอุปกรณ์ที่ใช่
+          แล้วสร้างจังหวะของชัยชนะในแบบของคุณ
+        </p>
+        <a class="button button-primary" href="#products">
+          ดูสินค้า <span aria-hidden="true">↗</span>
+        </a>
+        <div class="hero-note">
+          <span class="status-light" aria-hidden="true"></span>
+          ออกแบบมาเพื่อทุกแมตช์ของคุณ
+        </div>
+      </div>
+
+      <!-- ภาพประกอบสร้างจากรูปทรง CSS ทั้งหมด -->
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-ring art-ring-outer"></div>
+        <div class="art-ring art-ring-inner"></div>
+        <div class="art-cross art-cross-one"></div>
+        <div class="art-cross art-cross-two"></div>
+        <div class="art-core"></div>
+        <div class="art-caption">LEVEL UP<br><span>YOUR GAME</span></div>
+      </div>
+      <div class="hero-index" aria-hidden="true">01 / GEAR UP</div>
+    </section>
+
+    <section class="products-section section-pad" id="products">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> เลือกอุปกรณ์ของคุณ</p>
+            <h2>พร้อมลงสนาม</h2>
+          </div>
+          <p>อุปกรณ์ตัวอย่างสำหรับเซ็ตอัปเกมมิงในฝัน</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card reveal">
+            <div class="product-art laptop-art" aria-hidden="true">
+              <div class="laptop-screen"><span></span></div>
+              <div class="laptop-base"></div>
+            </div>
+            <div class="product-info">
+              <span class="product-type">NOTEBOOK</span>
+              <h3>โน้ตบุ๊กเกมมิง</h3>
+              <p>พลังแรง พร้อมออกเดินทางไปกับคุณ</p>
+              <a class="product-link" href="#about">ดูรายละเอียด <span aria-hidden="true">→</span></a>
+            </div>
+            <span class="card-number" aria-hidden="true">01</span>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-art mouse-art" aria-hidden="true">
+              <div class="mouse-shape"><span class="mouse-wheel"></span></div>
+              <span class="mouse-glow"></span>
+            </div>
+            <div class="product-info">
+              <span class="product-type">MOUSE</span>
+              <h3>เมาส์เกมมิง</h3>
+              <p>ควบคุมทุกจังหวะได้อย่างแม่นยำ</p>
+              <a class="product-link" href="#about">ดูรายละเอียด <span aria-hidden="true">→</span></a>
+            </div>
+            <span class="card-number" aria-hidden="true">02</span>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-art keyboard-art" aria-hidden="true">
+              <div class="keyboard-shape">
+                <i></i><i></i><i></i><i></i><i></i><i></i>
+                <i></i><i></i><i></i><i></i><i></i><i></i>
+                <i></i><i></i><i></i><i></i><i></i><i></i>
+                <i class="key-space"></i><i></i><i></i>
+              </div>
+            </div>
+            <div class="product-info">
+              <span class="product-type">KEYBOARD</span>
+              <h3>คีย์บอร์ดเกมมิง</h3>
+              <p>ทุกการกด คือคำสั่งที่พร้อมไปต่อ</p>
+              <a class="product-link" href="#about">ดูรายละเอียด <span aria-hidden="true">→</span></a>
+            </div>
+            <span class="card-number" aria-hidden="true">03</span>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-art headset-art" aria-hidden="true">
+              <div class="headset-band"></div>
+              <div class="ear-cup ear-cup-left"></div>
+              <div class="ear-cup ear-cup-right"></div>
+              <div class="headset-mic"></div>
+            </div>
+            <div class="product-info">
+              <span class="product-type">HEADSET</span>
+              <h3>หูฟังเกมมิง</h3>
+              <p>ได้ยินทุกรายละเอียดในสนามแข่ง</p>
+              <a class="product-link" href="#about">ดูรายละเอียด <span aria-hidden="true">→</span></a>
+            </div>
+            <span class="card-number" aria-hidden="true">04</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section-pad" id="about">
+      <div class="container about-panel">
+        <div class="about-symbol" aria-hidden="true"><span></span></div>
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> เกี่ยวกับโปรเจกต์</p>
+          <h2>เล่นให้สุด<br><span class="text-accent">ในสไตล์ของคุณ</span></h2>
+          <p>
+            เว็บไซต์ตัวอย่างนี้จัดทำขึ้นเพื่อฝึกสร้างเว็บด้วย HTML, CSS และ JavaScript
+            ไม่มีการจำหน่ายสินค้าและไม่มีความเกี่ยวข้องกับแบรนด์หรือผู้ผลิตใด
+          </p>
+        </div>
+        <span class="about-code" aria-hidden="true">NC—2025</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>NEON<span class="brand-accent">CORE</span></span>
+      </a>
+      <p>เว็บแฟนเมดเพื่อการศึกษา ไม่ใช่เว็บไซต์ทางการและไม่มีความเกี่ยวข้องกับ ROG หรือ ASUS</p>
+      <a class="back-to-top" href="#home">กลับขึ้นด้านบน ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
